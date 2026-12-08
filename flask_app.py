@@ -18,8 +18,8 @@ from flask import Flask, Response, jsonify, request
 HOST = os.environ.get("HOST", "0.0.0.0")
 PORT = int(os.environ.get("PORT", "5000"))
 DB_PATH = os.environ.get("NEXORA_DB", "nexora_users.db")
-ADMIN_USER = os.environ.get("NEXORA_ADMIN_USER", "admin")
-ADMIN_PASS = os.environ.get("NEXORA_ADMIN_PASS", "admin1234")
+ADMIN_USER = os.environ.get("NEXORA_ADMIN_USER", "ice1482et")
+ADMIN_PASS = os.environ.get("NEXORA_ADMIN_PASS", "1842111482")
 
 app = Flask(__name__)
 application = app
